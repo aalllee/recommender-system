@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+
+# Data & artefacts
+data/raw/*.csv
+data/processed/*
+!data/processed/.gitkeep
+submissions/
+
+# Logs
+*.log
